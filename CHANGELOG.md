@@ -2,6 +2,31 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.8.2] - 2026-11-29
+
+### Aggiunto
+- In Altro → Dati c'è «Azzera i dati»: cancella ripassi, risultati, serie,
+  sigilli, liste, quaderno delle frasi e piano di studio (con i promemoria già
+  programmati) per ripartire da zero. Chiede una conferma esplicita e non si
+  può annullare. Lingua, tema e le altre impostazioni restano.
+
+### Corretto
+- Il ripasso di oggi non si blocca più dopo aver scelto solo on'yomi o solo
+  kun'yomi negli esercizi: le domande di lettura dei kanji che non hanno
+  quel tipo di lettura aspettano finché la scelta lo permette di nuovo.
+- «Riprova» dopo aver scritto un kanji o una parola è solo esercizio: non dà
+  un secondo voto al ripasso e non conta di nuovo nei risultati della
+  sessione e nei sigilli.
+- Scrivere «nn» per ん nelle risposte e nella ricerca non dà più due ん
+  («honn» è ほん, «sennsei» è せんせい).
+- I promemoria non si sovrappongono più quando si cambiano in fretta le
+  impostazioni del piano: resta sempre l'ultima scelta.
+- Nei giorni del passaggio all'ora legale o solare, il grafico degli ultimi
+  30 giorni, la data del prossimo ripasso e il sigillo del ritorno contano
+  i giorni giusti.
+- Se il telefono si spegne mentre l'app salva una risposta o una pagina del
+  quaderno, la risposta successiva non va più persa.
+
 ## [0.8.1] - 2026-11-26
 
 ### Aggiunto
