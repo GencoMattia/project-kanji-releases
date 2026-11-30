@@ -2,6 +2,39 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.9.0] - 2026-11-30
+
+### Aggiunto
+- In Altro → Dati si possono esportare i progressi in un file e ripristinarli
+  da lì: ripassi e schede a intervalli, risultati, serie, sigilli e record,
+  liste, quaderno delle frasi, piano di studio e impostazioni. Il file si
+  salva dove si vuole (anche su Drive), così i progressi sopravvivono a una
+  reinstallazione o a un cambio di telefono. Prima di ripristinare l'app
+  mostra di quando è la copia e cosa contiene, e chiede conferma.
+- Studio dei kana: in Studia c'è la scheda «Kana», con hiragana e katakana
+  divisi in suoni base (46), con dakuten e handakuten (25) e suoni contratti
+  (33). Ogni tabella si scrive a memoria partendo dal rōmaji, con lo stesso
+  controllo dei tratti dei kanji, e si legge (a scelta o scrivendo il
+  rōmaji). Toccando un kana si vedono l'ordine dei tratti e il kana
+  corrispondente dell'altro alfabeto. I risultati entrano nel ripasso.
+- Nel piano di studio, «Prima i kana»: il ripasso presenta hiragana e
+  katakana prima di kanji e parole, con un ritmo a parte («Kana al giorno»,
+  10 di partenza, il doppio del ritmo regolare), poi prosegue da solo con il
+  resto.
+- Il primo avvio è una breve guida, che si può saltare: benvenuto e lingua,
+  da quale livello JLPT cominciare (con kanji, vocaboli o entrambi), quanto
+  studiare al giorno con il promemoria, e un giro dell'app. Le scelte vanno
+  nel piano di studio, che si cambia sempre da Oggi. Chi usava già l'app non
+  la vede. Dopo «Azzera i dati» la guida riparte (senza richiedere la lingua).
+
+### Modificato
+- I progressi ora sono salvati in un database SQLite sul telefono invece che
+  in file JSON. Ogni risposta scrive una riga sola invece di riscrivere tutto,
+  e all'avvio l'app legge solo i riepiloghi dello storico, non ogni risposta
+  data: resta veloce anche dopo anni di ripassi. Al primo avvio dopo
+  l'aggiornamento i dati esistenti vengono spostati nel database una volta
+  sola; le copie già esportate si possono ancora ripristinare.
+
 ## [0.8.2] - 2026-11-29
 
 ### Aggiunto
