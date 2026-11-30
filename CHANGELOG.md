@@ -2,6 +2,76 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.10.0] - 2026-11-30
+
+### Aggiunto
+- Scheda del kanji: per i jōyō, le letture della tabella ufficiale (2010)
+  sono in evidenza e le altre, meno comuni, più chiare. Sotto c'è «Parole
+  per lettura»: fino a due parole comuni in cui il kanji si legge proprio
+  così (学校 per ガク, 生きる per い·きる). Le parole in cui non si può dire con
+  certezza quale parte della lettura spetta a quale kanji (今日, 大人) non ci
+  sono.
+- Composizione dei kanji: sotto le forme di radicale e le parti c'è il nome
+  giapponese (氵 さんずい, 亻 にんべん, 宀 うかんむり), solo dove due fonti su
+  tre lo scrivono uguale.
+- Esercizi: domande al contrario. Dal significato scegli il kanji o la parola
+  (e dal rōmaji scegli il kana); fra le risposte sbagliate ci sono kanji e
+  kana dall'aspetto simile (今 e 令, シ e ツ). Si spegne nelle opzioni
+  dell'esercizio.
+- Katakana dei prestiti in Studia → Kana: 33 suoni come ファ, ティ, ウィ,
+  シェ, con scrittura dei tratti e domande a scelta. Non fanno parte del
+  piano di studio.
+- «Frase del giorno» in Oggi, con la scrittura nelle frasi accesa: una frase
+  sbloccata da scrivere in un minuto, la stessa per tutto il giorno.
+- Toccando la serie in Oggi si apre il calendario del tuo studio: una griglia
+  di settimane, dal primo giorno in cui hai risposto a oggi, dove ogni giorno
+  è più scuro quante più risposte hai dato. Toccando un giorno vedi quante
+  risposte sono state. In alto: giorni di fila, giorni di studio e risposte
+  in tutto.
+- Il ripasso si adatta alla tua memoria: quando ci sono abbastanza ripassi
+  (almeno 512 fatti a distanza di giorni) l'app calcola da sola, sul
+  telefono, i parametri di FSRS che descrivono come ricordi tu, e li usa
+  solo se prevedono le tue risposte meglio di quelli standard. Riprova ogni
+  300 risposte. Si spegne nel piano di studio («Adatta il ripasso alla tua
+  memoria»), dove si vede anche quando è stato adattato.
+- Nel piano di studio, «Prossimi 14 giorni»: un grafico con i ripassi in
+  scadenza e i nuovi di ogni giorno, che cambia mentre cambi il piano, e
+  quanti minuti al giorno ti chiede, misurati sui tuoi tempi. La stessa
+  stima prende il posto delle frasi fisse sotto il ritmo.
+- Secondo promemoria la sera (21:30, si cambia): arriva solo se il ripasso
+  del giorno è ancora da fare.
+- Nei grafici dei progressi, il tempo di studio degli ultimi 30 giorni
+  (giorno per giorno, ultima settimana e media) e, per scrittura, lettura e
+  significato, risposte, quanti ricordati nei ripassi e secondi a risposta.
+
+### Modificato
+- I gruppi di parole N5–N1 in Studia seguono le liste di vocaboli di Jonathan
+  Waller invece di essere ricavati dai kanji: non ci sono più parole come
+  八百長 fra le N5, e le liste sono quelle di chi studia per il JLPT. Restano
+  stime della comunità, non liste ufficiali.
+- Dati dei kanji aggiornati all'ultima versione di KANJIDIC2 (prima erano
+  fermi al 2019). Gli anni delle elementari seguono la revisione del 2020:
+  i kanji delle elementari sono 1.026, i 20 kanji delle prefetture (岡, 茨,
+  阜…) passano dalle medie al 4° anno e altri 37 cambiano anno (per esempio
+  胃 e 腸 dal 4° al 6°). Arriva 渾 fra i kanji per i nomi. Alcune letture e
+  significati sono corretti o completati come nel dizionario. I livelli JLPT
+  non cambiano.
+- 頬 e 填 si scrivono come nei testi di tutti i giorni, come già 剥 e 叱. La
+  forma ufficiale della tabella dei jōyō del 2010 (頰, 塡, 剝, 𠮟) è in una
+  nota nella scheda del kanji, e la ricerca trova il kanji anche con quella.
+  I progressi già fatti su 頰 e 塡 passano a 頬 e 填.
+
+### Corretto
+- Il rōmaji delle parole in katakana con suoni come ファ, ティ o ウィ ora è
+  giusto (fa, thi, wi): prima la vocale piccola veniva scritta a parte.
+
+### Migliorato
+- All'avvio kanji e vocaboli si leggono in background, mentre si apre il
+  database, invece che uno dopo l'altro.
+- I vecchi file dei progressi rimasti dopo il passaggio al database
+  (`.migrated`) si cancellano da soli, ma solo dopo aver controllato che il
+  database contenga tutte le loro risposte e pagine del quaderno.
+
 ## [0.9.0] - 2026-11-30
 
 ### Aggiunto
