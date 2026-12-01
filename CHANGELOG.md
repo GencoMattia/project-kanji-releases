@@ -2,6 +2,57 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.11.0] - 2026-12-01
+
+### Modificato
+- Kakō ha un nuovo identificativo, quello definitivo: questa versione si
+  installa come un'app nuova, accanto a quella che hai, e parte vuota. Per
+  portare i progressi: prima di aggiornare, nella Kakō che usi ora apri
+  Altro → Dati → «Esporta i progressi»; poi apri la Kakō nuova e al primo
+  avvio scegli «Ripristina da un backup». Quando ritrovi tutto, disinstalla
+  la vecchia: le icone sono uguali, ma la vecchia in Altro mostra una
+  versione precedente. Finché resta installata ti manda il suo promemoria e
+  continua a proporre questo aggiornamento.
+- Lettura dei kanji a scelta: la domanda chiede un solo tipo, on'yomi o
+  kun'yomi, e si toccano tutte le letture giuste (da una a quattro, fra sei
+  opzioni), poi Controlla. Sono giuste solo le letture della tabella ufficiale
+  dei jōyō. Se ne prendi solo una parte il punteggio è parziale, non un errore
+  pieno: almeno metà vale come risposta difficile nel ripasso, meno come
+  sbagliata. Vale anche nel ripasso del giorno.
+- La voce, dopo la risposta, legge solo le letture chieste e non tutte quelle
+  del kanji.
+- Scrittura a memoria: al terzo errore il kanji (o la parola) è bocciato.
+  Compare la guida per finirlo nella forma giusta, oppure si passa al
+  successivo con «Prossimo»; in tutti e due i casi vale come sbagliato nel
+  ripasso. Non vale quando si ricalca o si riprova un kanji già fatto.
+
+### Aggiunto
+- «Da studiare» in Studia: l'elenco degli esercizi bocciati (lettura o
+  significato sbagliati, scrittura con tre errori, un aiuto o la guida), con i
+  pulsanti per riscriverli o rileggerli. Ognuno esce dall'elenco alla prima
+  risposta non sbagliata. Compare solo quando c'è qualcosa.
+
+### Corretto
+- Vocali con macron (ō, ū…: Kakō, jōyō): i font dell'app non le avevano e il
+  telefono le disegnava con un altro font, spesso più in grassetto del
+  resto. Ora c'è un piccolo font di ripiego con lo stesso peso.
+- Barra di stato: con il tema di sistema scuro e quello dell'app chiaro, al
+  ritorno dall'background orario e icone restavano bianchi su sfondo chiaro.
+  Ora lo stile segue sempre il tema dell'app.
+- Cambio di giorno: se l'app restava aperta o in background a cavallo della
+  mezzanotte, la schermata «Oggi» mostrava ancora il giorno prima (ripasso
+  «fatto», settimana ferma). Ora si aggiorna a mezzanotte e al ritorno
+  nell'app, sempre sul giorno del calendario locale.
+- Con i caratteri grandi del telefono (Impostazioni → Schermo → Dimensione
+  carattere, fino al massimo) le schermate restano leggibili: niente più
+  testi tagliati o che escono dai riquadri. Le scelte come Automatico /
+  Chiaro / Scuro vanno una sotto l'altra quando non entrano affiancate, i
+  riquadri dei numeri (Progressi, Grafici) e i pulsanti dei set si
+  dispongono in colonna, la barra in basso e gli strumenti della scrittura
+  restano su una riga, la serie in Oggi sposta l'anello sopra il testo, e
+  le schede Kana / Kanji / Vocaboli vanno a capo. Le griglie di scrittura
+  non cambiano misura con il testo.
+
 ## [0.10.0] - 2026-11-30
 
 ### Aggiunto
