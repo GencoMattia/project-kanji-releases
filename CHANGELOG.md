@@ -2,6 +2,24 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.13.0] - 2026-12-05
+
+### Aggiunto
+- Scrittura: a fine sessione, se qualche esercizio è andato male (tre errori,
+  suggerimenti o guida completa, anche se lo avevi saltato con «Prossimo»),
+  l'app propone di riscrivere solo quelli. Prima «Ripeti gli errori» esisteva
+  solo nei quiz di lettura e significato, e le scritture bocciate non c'erano.
+
+### Modificato
+- Font dell'interfaccia: da Zen Kaku Gothic New a M PLUS 1p, che ha già le
+  vocali con macron (ō, ū…) e i kana. Ora Kakō e jōyō sono scritti tutti con
+  lo stesso font e lo stesso peso, senza font di ripiego per le macron.
+
+### Corretto
+- Il messaggio in basso («Hai sbloccato 30 nuove frasi da scrivere») ora
+  sparisce da solo dopo qualche secondo, anche con un servizio di
+  accessibilità attivo, e se cambi scheda non ti segue più.
+
 ## [0.12.0] - 2026-12-05
 
 ### Aggiunto
