@@ -2,6 +2,33 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.12.0] - 2026-12-05
+
+### Aggiunto
+- Piccole animazioni a pennello, brevi e una volta sola. Cambiando scheda la
+  pillola della barra in basso scivola e la pagina affiora. Su Oggi l'ensō
+  dei giorni di fila si traccia la prima volta che lo apri nella giornata, e
+  quando finisci il ripasso un timbro cade sul giorno di oggi. Le carte
+  toccabili affondano nella loro ombra quando le premi. Negli esercizi di
+  lettura e significato sulla risposta giusta si disegna un maru e su quella
+  sbagliata una batsu, con un piccolo tremito. Un sigillo nuovo si timbra con
+  qualche schizzo d'inchiostro e una vibrazione leggera. Nei set e nelle liste
+  le prime tessere affiorano una dopo l'altra. Una sessione tutta giusta
+  finisce con un hanamaru. Con «Rimuovi animazioni» attivo nelle impostazioni
+  di Android tutto compare già fermo.
+
+### Modificato
+- Scrittura: finito un kanji, scorri il foglio verso sinistra per passare al
+  successivo, come una carta del ripasso, senza spostare il dito fino ai
+  bottoni (Riprova e Avanti restano sotto). Se c'è un altro esercizio, dietro
+  si vede il foglio successivo, che prende il posto di quello che scorre via.
+  Il riquadro del risultato è più basso e largo quanto il foglio.
+
+### Corretto
+- Vocali con macron (ō, ū…): nella 0.11.0 erano ancora più marcate del resto
+  del testo. Il font di ripiego era troppo pesante e un po' più piccolo di
+  quello dell'app; ora è alleggerito e ridimensionato per combaciare.
+
 ## [0.11.0] - 2026-12-01
 
 ### Modificato
