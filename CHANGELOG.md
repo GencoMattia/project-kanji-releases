@@ -2,6 +2,31 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.14.0] - 2026-12-06
+
+### Modificato
+- Ripasso di Oggi in una sola sessione: scrittura, letture e significati
+  mescolati, invece di prima tutta la scrittura e poi i quiz. I kanji nuovi da
+  ricalcare tornano comunque alla fine, a memoria.
+- Una sola pagina di fine sessione per tutti gli esercizi: punteggio, gli
+  errori di ogni tipo in cima, poi quelli andati bene, e un solo «Ripeti gli
+  errori» che li ripropone tutti insieme. Vale anche per le sessioni di sola
+  scrittura, che prima chiedevano con una finestra.
+
+### Corretto
+- Oggi: finito un ripasso di sole letture o significati, la scheda restava
+  ferma (per esempio «5 nuove») e «Inizia» riproponeva gli stessi esercizi.
+  Ora si aggiorna a ogni risposta.
+- «Ripeti gli errori» nelle letture dei kanji: se avevi sbagliato gli on'yomi,
+  la ripetizione chiede di nuovo gli on'yomi (e i kun'yomi se avevi sbagliato
+  i kun'yomi), invece di scegliere a caso.
+- Letture a scelta multipla: dopo aver toccato una lettura, «Non lo so» sparisce.
+  Stava subito sotto «Controlla» e un tocco di troppo cancellava le scelte e
+  segnava la domanda come sbagliata.
+- Barra di stato: nelle schermate con la barra del titolo (set, liste, scheda
+  del kanji…) l'orario e le icone restavano bianchi sui temi chiari quando il
+  telefono era in tema scuro. Ora seguono sempre il tema dell'app.
+
 ## [0.13.0] - 2026-12-05
 
 ### Aggiunto
