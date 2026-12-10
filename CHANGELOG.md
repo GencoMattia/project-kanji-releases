@@ -2,6 +2,25 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.15.0] - 2026-12-10
+
+### Modificato
+- Ripasso di Oggi più equilibrato: i nuovi non arrivano più tutti dopo i
+  ripassi, ma mescolati nelle prime sessioni del giorno (al massimo un terzo
+  di ogni sessione, mai alla fine). Con 80 ripassi e 10 nuovi le sessioni da
+  20 portano 5, 3 e 2 nuovi, invece di tutti e 10 nella quinta.
+- Fine sessione del ripasso: dice quanto resta (esercizi e minuti) e offre
+  «Altri 20» o «Basta per oggi».
+
+### Aggiunto
+- Oggi: scegli cosa ripassare (Tutto, Kanji, Parole o Kana). Vale per la
+  giornata, poi si torna a Tutto; quelli esclusi aspettano e intanto non
+  contano come arretrato. Scegliendo Kanji o Parole, «Prima i kana» si ferma
+  per quel giorno.
+- Piano di studio: «Meno nuovi se resto indietro» (acceso). Se dai giorni
+  scorsi restano più ripassi di una sessione, quel giorno arriva metà dei
+  nuovi, e Oggi lo dice.
+
 ## [0.14.0] - 2026-12-06
 
 ### Modificato
