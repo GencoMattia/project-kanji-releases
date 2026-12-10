@@ -2,6 +2,14 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.16.0] - 2026-12-10
+
+### Modificato
+- La settimana nella carta della serie ora ha un quadrato per giorno con il
+  kanji del giorno (月火水木金土日) e sotto la sigla («lun», «mar»…) al posto
+  delle iniziali, che si confondevano (T/T, S/S). Il giorno di riposo è il
+  quadrato tratteggiato.
+
 ## [0.15.0] - 2026-12-10
 
 ### Modificato
