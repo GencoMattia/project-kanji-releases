@@ -2,6 +2,23 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.17.0] - 2026-12-18
+
+### Modificato
+- Il Fuji accoglie chi apre Kakō e fa da sfondo al titolo di Oggi. In Studia,
+  Progressi e Altro compaiono il bambù, una gru e gli strumenti di scrittura.
+  Le illustrazioni affiorano sulla carta e un tratto di pennello circonda
+  il numero di giorni di fila. Con «Rimuovi animazioni» è tutto subito visibile.
+- Su Oggi i conteggi del ripasso sono affiancati e un piccolo sigillo
+  accompagna «Inizia». Un tratto di pennello segue l'icona della scheda attiva.
+  Le carte hanno contorni più sottili e la grana dello sfondo è più leggera.
+
+### Corretto
+- In Studia le categorie vanno a capo quando lo spazio è poco. Anche
+  «Le mie liste» si può raggiungere senza scorrere in orizzontale.
+- Con il testo ingrandito, il titolo di Oggi resta separato dal Fuji e le
+  descrizioni dei temi si leggono sotto i campioni di colore.
+
 ## [0.16.0] - 2026-12-10
 
 ### Modificato
