@@ -2,6 +2,20 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.18.0] - 2026-12-24
+
+### Aggiunto
+- Significati in italiano per l'N5: kanji, parole e frasi d'esempio, quando
+  l'app è in italiano. Le voci che si somigliano hanno la sfumatura tra
+  parentesi: 暑い «caldo (di clima)», 熱い «caldo (al tatto)». Sono tradotti
+  dall'intelligenza artificiale: nelle schede li segnala l'etichetta «IA» e
+  sotto resta l'originale inglese. Gli altri livelli sono ancora in inglese.
+- La ricerca trova anche i significati in italiano dell'N5.
+
+### Modificato
+- Negli esercizi sul significato le risposte sbagliate non hanno più un
+  significato in comune con quella giusta.
+
 ## [0.17.0] - 2026-12-18
 
 ### Modificato
