@@ -2,6 +2,33 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.20.0] - 2026-12-25
+
+### Aggiunto
+- Se i dati salvati non si leggono, Kakō lo dice invece di fermarsi alla
+  schermata iniziale: si può riprovare e salvare una copia dei dati.
+- Se il telefono non riesce a salvare le risposte, per esempio perché la
+  memoria è piena, compare un avviso. Kakō le tiene da parte e riprova.
+
+### Modificato
+- Nella scrittura contano come aiuto solo i suggerimenti chiesti da te. Quello
+  che compare da solo dopo due errori sullo stesso tratto non boccia più.
+- «Ricomincia» non cancella gli errori e gli aiuti di quella scrittura.
+- Partendo da un livello più alto arrivano anche le parole scritte con i kanji
+  dei livelli saltati: prima restavano fuori.
+- Notifiche e schermata Oggi si preparano più in fretta quando i kanji studiati
+  sono molti.
+- Tolte 21 frasi d'esempio esplicite.
+
+### Corretto
+- Il ripristino da un file riesce del tutto o non cambia niente.
+- I kana iniziati oggi non tolgono più posto ai kanji nuovi, e viceversa.
+- Scegliere solo on'yomi o kun'yomi in un esercizio non nasconde più ripassi.
+- Ripetere un errore non consuma più il limite giornaliero dei ripassi.
+- Una scrittura fatta con un aiuto non finisce più con «Perfetto!».
+- I file degli aggiornamenti già installati vengono eliminati: occupavano
+  spazio e potevano bloccare la copia automatica di Android.
+
 ## [0.19.0] - 2026-12-25
 
 ### Aggiunto
