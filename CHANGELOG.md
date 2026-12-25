@@ -2,6 +2,15 @@
 
 Cosa cambia in ogni versione di Kakō, dalla più recente.
 
+## [0.19.0] - 2026-12-25
+
+### Aggiunto
+- Significati in italiano per tutti i livelli, da N5 a N1, e per le parole e le
+  frasi fuori dalle liste JLPT, quando l'app è in italiano. Come per l'N5, li
+  traduce l'intelligenza artificiale: li segnala l'etichetta «IA» e sotto resta
+  l'originale inglese. Dove il senso non è certo resta solo l'inglese.
+- La ricerca trova i significati in italiano di tutto il catalogo.
+
 ## [0.18.0] - 2026-12-24
 
 ### Aggiunto
